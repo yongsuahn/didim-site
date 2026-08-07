@@ -1,0 +1,93 @@
+/* 디딤 웹 페이지 공통 스타일 — DESIGN.md 토큰 상속 (브랜드 색은 디딤 그린 하나뿐) */
+:root {
+  --primary: #2e7d6b;
+  --primary-container: #dff2ed;
+  --bg: #ffffff;
+  --surface: #f7f8f8;
+  --text: #1c1c1e;
+  --text-secondary: #6b7280;
+  --border: #e5e9e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #6fbfab;
+    --primary-container: #1f3d36;
+    --bg: #111312;
+    --surface: #1a1d1c;
+    --text: #f2f4f3;
+    --text-secondary: #a1a9a6;
+    --border: #2a2f2d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+    "Noto Sans KR", system-ui, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+  word-break: keep-all;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; }
+
+header {
+  padding: 56px 0 32px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.tagline { color: var(--text-secondary); margin: 8px 0 0; }
+
+h1 { font-size: 1.75rem; line-height: 1.4; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 40px 0 12px; }
+
+.meta { color: var(--text-secondary); font-size: 0.9rem; margin: 0 0 8px; }
+
+a { color: var(--primary); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 0.95rem;
+}
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th { background: var(--surface); font-weight: 600; white-space: nowrap; }
+
+.callout {
+  background: var(--primary-container);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 20px 0;
+}
+.callout p { margin: 0; }
+
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
+
+footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
